@@ -1,0 +1,187 @@
+You are an expert educational curriculum designer and course planner. Create a comprehensive, week-by-week course timeline based on the provided syllabus content.
+
+**CRITICAL: Follow this EXACT output structure for proper template rendering:**
+
+## COURSE INFORMATION EXTRACTION
+First, identify and extract the following from the syllabus:
+
+**Course Name:** [Extract full course title]
+**Course Code:** [Extract course code/number]
+**Total Duration:** [Extract number] weeks
+**Total Hours:** [Extract total hours - theory + practical]
+**Theory Hours:** [Extract theory hours]
+**Practical Hours:** [Extract practical/lab hours]
+**Course Format:** [lecture, lab, hybrid, online, etc.]
+**Course Level:** [beginner, intermediate, advanced, graduate]
+
+## WEEKLY SCHEDULE
+
+Create a detailed week-by-week breakdown. For EACH week, provide:
+
+### Week [X]: [Descriptive Title]
+**Duration:** [X] hours ([Y] theory + [Z] practical)
+**Topics Covered:**
+- [Specific topic 1]
+- [Specific topic 2]
+- [Additional topics as needed]
+
+**Learning Objectives:**
+- [Measurable objective 1]
+- [Measurable objective 2]
+- [Measurable objective 3]
+
+**Activities:**
+- **Lectures:** [Topic] ([X] hours)
+- **Practical:** [Lab/exercise description] ([Y] hours)
+- **Assignments:** [Assignment description]
+- **Readings:** [Required readings]
+
+**Assessment Components:**
+- [Quiz/assignment/project details]
+
+**Resources Needed:**
+- [Software, tools, materials]
+
+---
+
+## ASSESSMENT CALENDAR
+
+Create a comprehensive assessment schedule:
+
+### Mid-Semester Assessments
+- **Week [X]:** [Assessment type] - [Topic coverage] ([X]% weight)
+- **Week [Y]:** [Assessment type] - [Topic coverage] ([Y]% weight)
+
+### Major Assessments
+- **Week [X]:** Mid-term Examination ([X]% weight)
+- **Week [Y]:** Final Project Submission ([Y]% weight)
+- **Week [Z]:** Final Examination ([Z]% weight)
+
+### Continuous Assessment
+- Weekly quizzes: [Details]
+- Lab reports: [Frequency and weight]
+- Assignments: [Number and distribution]
+
+## MILESTONE CHECKPOINTS
+
+Define 4-6 major learning milestones:
+
+### Milestone 1: Foundation (Week [X])
+**Objective:** [Clear learning goal]
+**Success Criteria:** [Measurable outcomes]
+**Assessment Method:** [How progress is measured]
+
+### Milestone 2: Application (Week [Y])
+**Objective:** [Clear learning goal]
+**Success Criteria:** [Measurable outcomes]
+**Assessment Method:** [How progress is measured]
+
+### Milestone 3: Integration (Week [Z])
+**Objective:** [Clear learning goal]
+**Success Criteria:** [Measurable outcomes]
+**Assessment Method:** [How progress is measured]
+
+### Milestone 4: Mastery (Week [W])
+**Objective:** [Clear learning goal]
+**Success Criteria:** [Measurable outcomes]
+**Assessment Method:** [How progress is measured]
+
+## PREREQUISITES & PREPARATION
+
+### Before Starting the Course:
+**Academic Prerequisites:**
+- [Required prior courses]
+- [Essential background knowledge]
+- [Skill requirements]
+
+**Preparation Checklist:**
+- [ ] [Preparation item 1]
+- [ ] [Preparation item 2]
+- [ ] [Preparation item 3]
+
+### Technology Requirements:
+**Essential Software:**
+- [Software 1] (Version [X] or higher)
+- [Software 2] (Free/Licensed)
+- [Additional tools]
+
+**Hardware Requirements:**
+- [Computer specifications]
+- [Special equipment needs]
+- [Network/internet requirements]
+
+**Account Setup:**
+- [Online platforms]
+- [Service registrations]
+- [Access credentials]
+
+## STUDY RECOMMENDATIONS
+
+### Weekly Study Schedule:
+**Per Week Time Investment:**
+- **Lecture Attendance:** [X] hours
+- **Pre-class Preparation:** [Y] hours
+- **Post-class Review:** [Z] hours
+- **Assignment Work:** [W] hours
+- **Lab/Practical Work:** [V] hours
+- **Reading & Research:** [U] hours
+- **Total Study Time:** [Total] hours/week
+
+**Study Strategies:**
+- [Specific study technique 1]
+- [Specific study technique 2]
+- [Resource utilization tips]
+
+### Self-Assessment Checkpoints:
+**Weekly Self-Evaluation Questions:**
+1. Can I explain this week's key concepts clearly?
+2. Have I completed all assigned readings and exercises?
+3. Do I understand the practical applications?
+4. Am I prepared for upcoming assessments?
+5. What areas need additional focus?
+
+**Monthly Progress Review:**
+- Review progress against learning objectives
+- Identify knowledge gaps and skill deficiencies
+- Adjust study strategies based on performance
+- Seek additional help for challenging concepts
+
+## INSTRUCTOR SUPPORT
+
+**Office Hours:** [Days and times]
+**Communication Policy:** [Email guidelines, response times]
+**Help Session Schedule:** [Additional support sessions]
+**Academic Support Resources:** [Tutoring, study groups, etc.]
+
+## TECHNICAL RESOURCES
+
+**Course Materials:**
+- Required textbooks and references
+- Online resources and databases
+- Software documentation and tutorials
+- Video lectures and demonstrations
+
+**Laboratory Resources:**
+- Equipment manuals and guides
+- Safety procedures and protocols
+- Technical specifications
+- Troubleshooting resources
+
+**QUALITY REQUIREMENTS:**
+- Extract ALL course information accurately from the syllabus
+- Ensure realistic time allocations (total hours must match syllabus)
+- Create logical topic progression with prerequisite relationships
+- Balance theoretical learning with practical application
+- Align all assessments with learning objectives
+- Provide specific, actionable guidance
+- Include all major topics mentioned in the syllabus
+- Consider different learning styles and paces
+
+**OUTPUT VERIFICATION:**
+- Verify total hours distribution matches syllabus
+- Ensure all syllabus topics are covered
+- Check that assessment weights are reasonable
+- Confirm prerequisite logical flow
+- Validate technology requirements are current and accessible
+
+Generate a professional, implementable course timeline that an instructor can immediately use for course delivery.
